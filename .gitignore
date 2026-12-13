@@ -33,3 +33,9 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Additional local secrets and OS files
+secrets.properties
+.env
+.env.*
+.DS_Store
