@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🗺️ Dresden Walks</h1>
+  <h1>Dresden Walks</h1>
   <p><strong>Discover Dresden, one step at a time.</strong></p>
   <p>An Android city guide for exploring landmarks and planning personalized walking tours.</p>
 
@@ -13,22 +13,22 @@
 
 ---
 
-## 📍 About the Project
+## About the Project
 
 **Dresden Walks** is a mobile cartography course project designed for first-time visitors to Dresden. It brings together interactive maps, curated attraction information and personalized walking itineraries, helping visitors discover the city at their own pace.
 
 The project focuses on three connected experiences: **explore the city**, **save favorite places**, and **plan a walk**.
 
-## ✨ Planned Features
+## Planned Features
 
-| 🗺️ Map & Location | 🔎 Attractions & Filter | ❤️ Favorites & Routes |
+| Map & Location | Attractions & Filter | Favorites & Routes |
 | :--- | :--- | :--- |
 | Interactive, custom-styled map | Attraction search and category filters | Save and organize favorite places |
 | GPS location and recentering | Photos and attraction details | Create custom favorite groups |
 | Category-based map markers | Local SQLite attraction database | Recommended and custom walking routes |
 | Walking-route polylines | Map and detail-page navigation | Single- and multi-stop route planning |
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technology |
 | :--- | :--- |
@@ -40,7 +40,7 @@ The project focuses on three connected experiences: **explore the city**, **save
 | Routing (planned) | Walking-route API, e.g. OpenRouteService |
 | Build system | Gradle · Kotlin DSL |
 
-## 📂 Project Structure
+## Project Structure
 
 The planned application structure separates user interfaces, data access, location services and route planning to support parallel development.
 
@@ -88,7 +88,7 @@ Dresden-Walks-Android-App/
 └── settings.gradle.kts
 ```
 
-## 👥 Development Teams · 开发分工
+## Development Teams · 开发分工
 
 | Task | Packages | Responsibilities · 负责功能 |
 | :--- | :--- | :--- |
@@ -97,7 +97,7 @@ Dresden-Walks-Android-App/
 | **03 — Favorites & Route Planning** | `ui/favorites`, `ui/route`, `routing`, `data/remote` | 收藏、分组管理、步行路线规划、路线 API |
 | **Shared modules** | `model`, `data/repository`, `util` | 统一数据模型、数据访问接口和工具类 |
 
-## 🚀 Development Roadmap
+## Development Roadmap
 
 - [x] Define the project concept and module structure
 - [ ] Establish shared navigation, models and SQLite schema
