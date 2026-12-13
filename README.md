@@ -42,50 +42,52 @@ The project focuses on three connected experiences: **explore the city**, **save
 
 ## Project Structure
 
-The planned application structure separates user interfaces, data access, location services and route planning to support parallel development.
+The Android Studio project is located in [Dresden Walks Projekt](Dresden%20Walks%20Projekt/). Open that folder in Android Studio. The application structure separates user interfaces, data access, location services and route planning to support parallel development.
 
 ```text
 Dresden-Walks-Android-App/
-├── app/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/com/dresdenwalks/app/
-│   │   │   │   ├── MainActivity.java
-│   │   │   │   ├── model/
-│   │   │   │   ├── data/
-│   │   │   │   │   ├── local/          # SQLite and local data
-│   │   │   │   │   ├── remote/         # Routing API
-│   │   │   │   │   └── repository/     # Shared data access
-│   │   │   │   ├── ui/
-│   │   │   │   │   ├── common/         # Shared navigation
-│   │   │   │   │   ├── map/
-│   │   │   │   │   ├── filter/
-│   │   │   │   │   ├── attraction/
-│   │   │   │   │   ├── favorites/
-│   │   │   │   │   └── route/
-│   │   │   │   ├── location/           # GPS and permissions
-│   │   │   │   ├── routing/            # Route planning logic
-│   │   │   │   └── util/
-│   │   │   ├── res/
-│   │   │   │   ├── layout/
-│   │   │   │   ├── drawable/
-│   │   │   │   ├── menu/
-│   │   │   │   ├── raw/
-│   │   │   │   ├── mipmap-*/
-│   │   │   │   └── values/
-│   │   │   ├── assets/
-│   │   │   │   ├── data/
-│   │   │   │   └── images/
-│   │   │   └── AndroidManifest.xml
-│   │   ├── test/
-│   │   └── androidTest/
-│   └── build.gradle.kts
-├── docs/
-│   └── architecture.md
-├── gradle/
 ├── README.md
-├── build.gradle.kts
-└── settings.gradle.kts
+├── .gitignore
+└── Dresden Walks Projekt/
+    ├── app/
+    │   ├── src/
+    │   │   ├── main/
+    │   │   │   ├── java/com/dresdenwalks/app/
+    │   │   │   │   ├── MainActivity.java
+    │   │   │   │   ├── model/
+    │   │   │   │   ├── data/
+    │   │   │   │   │   ├── local/          # SQLite and local data
+    │   │   │   │   │   ├── remote/         # Routing API
+    │   │   │   │   │   └── repository/     # Shared data access
+    │   │   │   │   ├── ui/
+    │   │   │   │   │   ├── common/         # Shared navigation
+    │   │   │   │   │   ├── map/
+    │   │   │   │   │   ├── filter/
+    │   │   │   │   │   ├── attraction/
+    │   │   │   │   │   ├── favorites/
+    │   │   │   │   │   └── route/
+    │   │   │   │   ├── location/           # GPS and permissions
+    │   │   │   │   ├── routing/            # Route planning logic
+    │   │   │   │   └── util/
+    │   │   │   ├── res/
+    │   │   │   │   ├── layout/
+    │   │   │   │   ├── drawable/
+    │   │   │   │   ├── menu/
+    │   │   │   │   ├── raw/
+    │   │   │   │   ├── mipmap-*/
+    │   │   │   │   └── values/
+    │   │   │   ├── assets/
+    │   │   │   │   ├── data/
+    │   │   │   │   └── images/
+    │   │   │   └── AndroidManifest.xml
+    │   │   ├── test/
+    │   │   └── androidTest/
+    │   └── build.gradle.kts
+    ├── docs/
+    │   └── architecture.md
+    ├── gradle/
+    ├── build.gradle.kts
+    └── settings.gradle.kts
 ```
 
 ## Development Teams · 开发分工
