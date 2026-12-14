@@ -1,3 +1,49 @@
-<resources>
+<resources> <!-- 这个文件用于统一管理 App 中显示的文字 -->
+    <!-- App 名称 -->
     <string name="app_name">Dresden Walks</string>
+    <!-- 底部导航栏 -->
+    <string name="nav_map">Map</string>
+    <string name="nav_filter">Filter</string>
+    <string name="nav_favorites">Favorites</string>
+    <!-- 侧边菜单 -->
+    <string name="nav_about">About</string>
+    <string name="open_menu">Open navigation menu</string>
+    <!-- 侧边菜单中的项目宣传语 -->
+    <string name="app_subtitle">Discover Dresden on foot</string>
+
+    <!-- 三个主页面的临时占位文字 -->
+    <string name="map_placeholder">Map Page</string>
+    <string name="filter_placeholder">Filter Page</string>
+    <string name="favorites_placeholder">Favorites Page</string>
+
+    <!-- About 对话框 -->
+    <string name="about_title">About Dresden Walks</string>
+    <string name="about_description">
+    A mobile cartography project developed at TU Dresden,
+    Winter Semester 2026/27.
+</string>
+
+    <!-- 隐藏菜单的功能名称 -->
+    <string name="nav_transport">Transport</string>
+    <string name="nav_language">Language</string>
+    <string name="nav_help">Help</string>
+
+    <!-- 关闭侧边菜单 -->
+    <string name="close_menu">Close navigation menu</string>
+
+    <!-- 辅助功能的临时说明 -->
+    <string name="transport_description">
+    Public transport information will be available here.
+</string>
+
+    <string name="language_description">
+    Language settings will be available here.
+</string>
+
+    <!-- 使用帮助 -->
+    <string name="help_description">
+    Explore attractions on the Map, browse categories in Filter,
+    and organize saved attractions in Favorites.
+</string>
+
 </resources>

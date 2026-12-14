@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 地图页面入口 -->
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/ic_map"
+        android:title="@string/nav_map" />
+
+    <!-- 景点筛选页面入口 -->
+    <item
+        android:id="@+id/nav_filter"
+        android:icon="@drawable/ic_filter"
+        android:title="@string/nav_filter" />
+
+    <!-- 收藏 -->
+    <item
+        android:id="@+id/nav_favorites"
+        android:icon="@drawable/ic_favorites"
+        android:title="@string/nav_favorites" />
+
+    <!-- android:id	菜单选项的唯一标识 -->
+    <!-- android:icon	显示的图标 -->
+    <!-- android:title	显示的名称 -->
+
+    <!-- 可以通过 R.id.nav_map 判断用户是否点击了地图按钮 -->
+</menu>

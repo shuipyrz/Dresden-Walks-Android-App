@@ -33,11 +33,20 @@ android {
 }
 
 dependencies {
+    // Android Activity 相关功能
     implementation(libs.activity.ktx)
+    // AndroidX 应用兼容组件
     implementation(libs.appcompat)
+    // ConstraintLayout 约束布局
     implementation(libs.constraintlayout)
+    // Material Design 组件
+    // 用于 Toolbar、BottomNavigationView、NavigationView 等
     implementation(libs.material)
+    // 单元测试
     testImplementation(libs.junit)
+    // Android 设备端测试
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
+    // DrawerLayout：左侧抽屉式菜单
+    implementation(libs.drawerlayout)
 }
